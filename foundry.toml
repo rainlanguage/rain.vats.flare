@@ -35,6 +35,7 @@ forge-std = "1.17.0"
 "rain-factory" = "0.2.24"
 "rain-flare" = "0.1.13"
 "rain-math-fixedpoint" = "0.2.6"
+"rain-time" = "0.1.1"
 
 [soldeer]
 recursive_deps = false
