@@ -28,12 +28,12 @@ remappings = [
 # (ERC20PriceOracleReceiptVault). The rest mirror rain-vats's own set because
 # compiling the vault pulled in from rain-vats requires its transitive imports
 # to resolve here too.
-"rain-vats" = "0.2.24"
+"rain-vats" = "0.2.26"
 forge-std = "1.17.0"
 "@openzeppelin-contracts" = "5.7.0"
 "@openzeppelin-contracts-upgradeable" = "5.7.0"
 "rain-factory" = "0.2.17"
-"rain-flare" = "0.1.10"
+"rain-flare" = "0.1.13"
 "rain-math-fixedpoint" = "0.2.5"
 
 [soldeer]

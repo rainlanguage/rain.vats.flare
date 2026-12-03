@@ -28,10 +28,10 @@ integrity = "07318049de2377ecbcab4c9db845a4d93bbf48aaf0e2700a434b15c1f52fb0da"
 
 [[dependencies]]
 name = "rain-flare"
-version = "0.1.10"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-flare/0_1_10_18-11-2026_23:01:18_rain.zip"
-checksum = "eab81f8dc252a99fab29aa72c0df406ec4b06d29c1305d0db870285f612f4a17"
-integrity = "6a09920bcd0db6c9d0e8662d16c18f0c8e2b718a583f4decc6b02303f0c0d612"
+version = "0.1.13"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-flare/0_1_13_03-12-2026_13:08:34_rain.zip"
+checksum = "ffbf75c54536d566df51f93b3be9ef2fa9a6017e9e7a93ebe704d5d8b4b9092c"
+integrity = "5f6729db188fca5cba5afaff216051addb2a18060501bd755a0577841a92080d"
 
 [[dependencies]]
 name = "rain-math-fixedpoint"
@@ -42,7 +42,7 @@ integrity = "016defab39e45c901a8c6d89649c5118602edfe14de5297d9ca6718ae513c816"
 
 [[dependencies]]
 name = "rain-vats"
-version = "0.2.24"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-vats/0_2_24_18-11-2026_23:00:25_rain.zip"
-checksum = "3542ed12c6a0a3fea83c157c46ade8fe2a615cb1023bc467fb6890c4663fb30a"
-integrity = "a5d17903f37fb390e320c8458a187fa45ea46839b5799b29dd6d9c67f01ea22c"
+version = "0.2.26"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-vats/0_2_26_03-12-2026_17:24:43_rain.zip"
+checksum = "63e67fb105ce538233f630227cc1836ce22ef9580ac9864b2e855ecd0b23725e"
+integrity = "341db54e7b11dbecb1863f3adfea3cb904c403f335e629f38c53d4e3915005fd"

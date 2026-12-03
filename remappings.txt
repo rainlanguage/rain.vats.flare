@@ -2,6 +2,6 @@
 @openzeppelin-contracts-upgradeable-5.7.0/=dependencies/@openzeppelin-contracts-upgradeable-5.7.0/
 forge-std-1.17.0/=dependencies/forge-std-1.17.0/
 rain-factory-0.2.17/=dependencies/rain-factory-0.2.17/
-rain-flare-0.1.10/=dependencies/rain-flare-0.1.10/
+rain-flare-0.1.13/=dependencies/rain-flare-0.1.13/
 rain-math-fixedpoint-0.2.5/=dependencies/rain-math-fixedpoint-0.2.5/
-rain-vats-0.2.24/=dependencies/rain-vats-0.2.24/
+rain-vats-0.2.26/=dependencies/rain-vats-0.2.26/
