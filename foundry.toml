@@ -32,9 +32,9 @@ remappings = [
 forge-std = "1.17.0"
 "@openzeppelin-contracts" = "5.7.0"
 "@openzeppelin-contracts-upgradeable" = "5.7.0"
-"rain-factory" = "0.2.17"
+"rain-factory" = "0.2.24"
 "rain-flare" = "0.1.13"
-"rain-math-fixedpoint" = "0.2.5"
+"rain-math-fixedpoint" = "0.2.6"
 
 [soldeer]
 recursive_deps = false

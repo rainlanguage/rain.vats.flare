@@ -9,7 +9,7 @@ import {SFLR_CONTRACT} from "rain-flare-0.1.13/src/lib/sflr/LibSceptreStakedFlar
 import {
     LibFixedPointDecimalArithmeticOpenZeppelin,
     Math
-} from "rain-math-fixedpoint-0.2.5/src/lib/LibFixedPointDecimalArithmeticOpenZeppelin.sol";
+} from "rain-math-fixedpoint-0.2.6/src/lib/LibFixedPointDecimalArithmeticOpenZeppelin.sol";
 
 /// @title ERC20PriceOracleReceiptVaultFlareForkTest
 /// @notice Fork tests exercising rain.vats's ERC20PriceOracleReceiptVault

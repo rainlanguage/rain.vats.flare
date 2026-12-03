@@ -8,7 +8,7 @@ import {LibFork} from "rain-flare-0.1.13/src/../test/fork/LibFork.sol";
 import {
     LibFixedPointDecimalArithmeticOpenZeppelin,
     Math
-} from "rain-math-fixedpoint-0.2.5/src/lib/LibFixedPointDecimalArithmeticOpenZeppelin.sol";
+} from "rain-math-fixedpoint-0.2.6/src/lib/LibFixedPointDecimalArithmeticOpenZeppelin.sol";
 import {Vm} from "forge-std-1.17.0/src/Vm.sol";
 import {SFLR_CONTRACT} from "rain-flare-0.1.13/src/lib/sflr/LibSceptreStakedFlare.sol";
 import {LibFtsoV2LTS, FLR_USD_FEED_ID} from "rain-flare-0.1.13/src/lib/lts/LibFtsoV2LTS.sol";
