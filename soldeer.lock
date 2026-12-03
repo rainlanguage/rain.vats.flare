@@ -49,7 +49,7 @@ integrity = "d6994baf930ecfb034301a4bddb64d2dd8f2a21893f44b097c02a64e5153242c"
 
 [[dependencies]]
 name = "rain-vats"
-version = "0.2.26"
-url = "https://soldeer-revisions.s3.amazonaws.com/rain-vats/0_2_26_03-12-2026_17:24:43_rain.zip"
-checksum = "63e67fb105ce538233f630227cc1836ce22ef9580ac9864b2e855ecd0b23725e"
-integrity = "341db54e7b11dbecb1863f3adfea3cb904c403f335e629f38c53d4e3915005fd"
+version = "0.2.27"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-vats/0_2_27_03-12-2026_19:59:01_rain.zip"
+checksum = "d4d089d2d90330f249805fb94a8d548e6db4b0f3be058f1066ba85d375590222"
+integrity = "ad7661697410a5bdf911e01fd38f5c9c1e3fc9dd11c26b0132ef698a24b35715"

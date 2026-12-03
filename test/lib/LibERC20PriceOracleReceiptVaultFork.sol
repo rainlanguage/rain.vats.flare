@@ -3,7 +3,7 @@
 pragma solidity ^0.8.25;
 
 import {IERC20} from "forge-std-1.17.0/src/interfaces/IERC20.sol";
-import {ERC20PriceOracleReceiptVault} from "rain-vats-0.2.26/src/concrete/vault/ERC20PriceOracleReceiptVault.sol";
+import {ERC20PriceOracleReceiptVault} from "rain-vats-0.2.27/src/concrete/vault/ERC20PriceOracleReceiptVault.sol";
 import {LibFork} from "rain-flare-0.1.13/src/../test/fork/LibFork.sol";
 import {
     LibFixedPointDecimalArithmeticOpenZeppelin,
